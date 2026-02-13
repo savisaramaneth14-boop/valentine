@@ -1,0 +1,50 @@
+body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            margin: 0;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 7vw;
+            color: #ff4d88;
+        }
+
+        img {
+            width: 70%;
+            max-width: 300px;
+            border-radius: 20px;
+        }
+
+        .buttons {
+            margin-top: 30px;
+            position: relative;
+            height: 150px;
+        }
+
+        button {
+            font-size: 5vw;
+            padding: 12px 20px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+        }
+
+        #yesBtn {
+            background-color: #ff4d88;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: gray;
+            color: white;
+            position: absolute;
+        }
+
+        @media (min-width: 768px) {
+            h1 { font-size: 40px; }
+            button { font-size: 20px; }
+        }

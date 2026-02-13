@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="valentine.css">    
+</head>
+
+<body>
+
+    <img src="https://media.tenor.com/hoyuTuaA1AEAAAAm/sending-love.webp alt="Cute Picture">
+
+    <h1>Will You Be My Valentine? 💖</h1>
+
+    <div class="buttons">
+        <button id="yesBtn" onclick="yesClicked()">Yes 💕</button>
+        <button id="noBtn" ontouchstart="moveButton()" onmouseover="moveButton()">No 😢</button>
+    </div>
+
+    <script>
+        function yesClicked() {
+            document.body.innerHTML = `
+		<img src="https://media.tenor.com/Z8f8pPoOXPMAAAAm/peach-goma.webp" alt="cuddle">
+                <h1 style="font-size:8vw;">YAYYYY!!! 💕</h1>
+                <p style="font-size:6vw;">I love you forever ❤️</p>
+                <img src="cute.jpg" style="width:70%;max-width:300px;">
+            `;
+        }
+
+        function moveButton() {
+            let btn = document.getElementById("noBtn");
+            let parent = document.querySelector(".buttons");
+
+            let x = Math.random() * (parent.clientWidth - 100);
+            let y = Math.random() * (parent.clientHeight - 50);
+
+            btn.style.left = x + "px";
+            btn.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
